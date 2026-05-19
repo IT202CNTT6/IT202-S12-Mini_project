@@ -1,5 +1,6 @@
-CREATE DATABASE IF NOT EXISTS social_network;
+CREATE DATABASE  social_network;
 USE social_network;
+
 drop database social_network;
 CREATE TABLE users (
     user_id INT PRIMARY KEY AUTO_INCREMENT,
